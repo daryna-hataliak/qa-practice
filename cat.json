@@ -1,0 +1,15 @@
+{
+    "name":"Zefir",
+    "age":1,
+    "appearance": {
+        "color":"white",
+        "eyes":"blue"
+    },
+    "owners": [
+        {"firstowner":"FN1 LN1"
+    },
+    {
+        "secondowner":"FN2 LN2"
+    }
+    ]
+}
